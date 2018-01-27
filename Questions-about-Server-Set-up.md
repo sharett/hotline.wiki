@@ -4,7 +4,9 @@
 
 (Step 1.b.ii) Also, what is LEMP on 16.04, and how is it different from LAMP on 16.04?
 
-(Step 1.b.ii)
+MADE IT THROUGH STEP 1!
+
+
 
 
   

@@ -13,13 +13,15 @@ MADE IT THROUGH STEP 1!
 (Steps 2.b.xi.3 & 2.b.xi.4) I don't see these additional steps in the mac instructions.  
 
 (Step 2.d.5) What should I see when I enter the command "# sudo ufw status"?  I see a lot more information than is presented in the mac instructions.  More specifically, the mac instructions say I should see something like this:
-> Status: active
+Status: active
 
-> To                         Action      From
-> --                         ------      ----
-> OpenSSH                    ALLOW       Anywhere
-> OpenSSH (v6)               ALLOW       Anywhere (v6)
+To                         Action      From
+--                         ------      ----
+OpenSSH                    ALLOW       Anywhere
+OpenSSH (v6)               ALLOW       Anywhere (v6)
+
 But I see this:
+
 > WARN: / is group writable!
 > Status: active
 

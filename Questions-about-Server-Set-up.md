@@ -45,11 +45,9 @@ But I see this:
              
 > OpenSSH (v6)               ALLOW       Anywhere (v6)  
  
+(Step 2.e.vi) I am using a mac.  Is FileZilla a PuTTY thing?  I'm not sure how to follow the instructions regarding how to view the directory tree of my server.
 
-
-
-
-
+(Step 2.e.viii) There are multiple "server_name" entries in the file.  So I'm not sure how to proceed.  There is the "server_name" entry under server { ... }.  Then there is one that's commented out under "# another virtual host using mix of IP-, name-, and port-based configuration server{ [...] }".  Then there's one that's commented out under # HTTPS server.  Since I'm setting up https, do I need to uncomment the last of these?
 
 
 
